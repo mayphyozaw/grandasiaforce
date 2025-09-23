@@ -12,47 +12,7 @@
 		</div>
 	</section>
 	   
-    <section class="countries-section" hidden>
-		<div class="auto-container">
-			<div class="bg-layer" style="background-image: url({{asset('assets/images/icons/bg-shape-3.png')}})"></div>
-
-			<div class="sec-title text-center">
-				<span class="sub-title">COUNTRIES WE OFFER</span>
-				<h2>Countries We Support <br>for Immigration.</h2>
-			</div>
-
-			<div class="banner-box-three mb-0">
-				<div class="inner-box">
-					<div class="title-column" style="display: flex; align-items: center;">
-						<figure class="image overlay-anim"><img src="{{asset('data/contact/whatsapp.jpg')}}" alt="" style="width:100px;"></figure>
-                        <figure class="image overlay-anim"><img src="{{asset('data/contact/line.jpg')}}" alt="" style="width:100px;"></figure>
-                    </div>
-						<div class="text">
-                            <h4 class="title">
-                                Mr. Thaung Win Htay
-                            <span style="font-family:var(--text-font); font-size: 16px; color:#73787d">htay.t@grandasiaforce-gaf.com</span><br>
-                            <span style="font-family:var(--text-font); font-size: 16px; color:#73787d">Myanmar: +959 7501 26100</span><br>
-                            <span style="font-family:var(--text-font); font-size: 16px; color:#73787d">Thai: +669 4296 6106</span><br>
-                            <span style="font-family:var(--text-font); font-size: 16px; color:#73787d">Line ID: winhtay36</span>
-                            </h4>
-                        </div>
-                        
-				
-					<div class="text-column">
-						<div class="text">
-                            <h4 class="title">
-                                Mr Naing Win Tun
-                            <span style="font-family:var(--text-font); font-size: 16px; color:#73787d">tun.n@grandasiaforce-gaf.com</span><br>
-                            <span style="font-family:var(--text-font); font-size: 16px; color:#73787d">Myanmar: +959 7771 85588</span><br>
-                            <span style="font-family:var(--text-font); font-size: 16px; color:#73787d">Thai: 0831506077</span><br>
-                            <span style="font-family:var(--text-font); font-size: 16px; color:#73787d">Line ID: 0900104512</span>
-                            </h4>
-                        </div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
+  
 	<section class="contact-details"> 
     
 		<div class="container ">
@@ -147,78 +107,5 @@
 		
 	</section>
     
-    <section class="talk-three-area" style="background-image: url({{asset('assets/images/background/bg9.jpg')}});background-color:rgba(255, 255, 255, 0.6980392157);backdrop-filter:blur(10px);" hidden>
-		<div class="row g-0 justify-content-end">
-            <div class="col-xl-5 col-lg-6">
-					<div class="talk-three__form pt-120 pb-120">
-						<div class="section-header mb-50">
-							<span class="sub-title">Need any help?</span>
-							<h2>Get in touch with us</h2>
-							<div class="text">Lorem ipsum is simply free text available dolor sit amet consectetur notted adipisicing elit sed do eiusmod tempor incididunt simply dolore magna.</div>
-						</div>
-						<ul class="list-unstyled contact-details__info">
-							<li class="d-block d-sm-flex align-items-sm-center ">
-								<div class="icon">
-									<span class="far fa-phone-plus"></span>
-								</div>
-								<div class="text ml-xs--0 mt-xs-10">
-									<h6>Have any question?</h6>
-									<a href="tel:980089850"><span>Free</span> +92 (020)-9850</a>
-								</div>
-							</li>
-							<li class="d-block d-sm-flex align-items-sm-center ">
-								<div class="icon">
-									<span class="far fa-envelope fa-fw"></span>
-								</div>
-								<div class="text ml-xs--0 mt-xs-10">
-									<h6>Write email</h6>
-									<a href="https://html.kodesolution.com/cdn-cgi/l/email-protection#8ce2e9e9e8e4e9e0fcccefe3e1fcede2f5a2efe3e1"><span class="__cf_email__" data-cfemail="d0beb5b5b4b8b5bca090b3bfbda0b1bea9feb3bfbd">[email&#160;protected]</span></a>
-								</div>
-							</li>
-							<li class="d-block d-sm-flex align-items-sm-center ">
-								<div class="icon">
-									<span class="far fa-location-dot fa-fw"></span>
-								</div>
-								<div class="text ml-xs--0 mt-xs-10">
-									<h6>Visit anytime</h6>
-									<span>66 broklyn golden street. New York</span>
-								</div>
-							</li>
-						</ul>
-					</div>
-			</div>
-			<div class="col-xl-7 col-lg-6">
-				<div class="talk-three__form pt-120 pb-120">
-					<div class="section-header mb-50">
-						<h2 class="wow splt-txt" data-splitting>Call us for any inquiry and <br> get in touch with us </h2>
-					</div>
-					<form action="#0">
-						<div class="row g-4">
-							<div class="col-sm-6">
-								<input class="rounded-0" type="text" placeholder="Your Name">
-							</div>
-							<div class="col-sm-6">
-								<input class="rounded-0" type="email" placeholder="Email Address">
-							</div>
-							<div class="col-sm-6">
-								<input class="rounded-0" type="text" placeholder="Phone">
-							</div>
-							<div class="col-sm-6">
-								<input class="rounded-0" type="text" placeholder="Type Service Name">
-							</div>
-						</div>
-						<textarea class="mt-4 rounded-0" name="masage" id="masage" placeholder="Write a Message"></textarea>
-						<button class="theme-btn btn-style-one mt-30">Submit Now <i class="ml-10 fa-light fa-arrow-up-right"></i></button>
-					</form>
-				</div>
-			</div>
-            
-		</div>
-	</section>
-
-
-    
-
-
 @endsection
 

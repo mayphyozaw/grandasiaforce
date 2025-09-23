@@ -3,7 +3,7 @@
 			<!-- Slide Item -->
 			<div class="slide-item">
 				<div class="">
-					<img src="{{asset('data/slider/1.jpg')}}" alt="">
+					<img src="{{asset('data/slider/slider1.jpg')}}" alt="">
 				</div>
 				<div class="auto-container">
 					<div class="slide-inner">

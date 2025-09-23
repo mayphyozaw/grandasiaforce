@@ -60,8 +60,8 @@
                         </li>
                         <li><a href="#" style="font-weight:bold">Company Profile</a></li>
                         <li><a href="#" style="font-weight:bold">Country We Serve</a></li>
-                        <li><a href="#" style="font-weight:bold">Job Apply</a></li>
-                        <li><a href="#" style="font-weight:bold">Activities</a></li>
+                        <li><a href="{{route('cv.index')}}" style="font-weight:bold">Job Apply</a></li>
+                        <li><a href="{{route('activities.index')}}" style="font-weight:bold">Activities</a></li>
                         <li><a href="{{route('contact.index')}}" style="font-weight:bold">Contact</a></li>
                     </ul>
                 </nav>

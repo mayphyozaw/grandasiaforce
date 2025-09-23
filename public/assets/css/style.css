@@ -4848,7 +4848,7 @@ Section Title
 }
 @media (max-width: 991.98px) {
   .features-section {
-    padding: 120px 0 104px;
+    padding: 50px 0 104px;
   }
 }
 .features-section .bg-layer {
@@ -5946,7 +5946,7 @@ Section Title
 ***/
 .features-section-eight {
   position: relative;
-  padding: 120px 0;
+  padding: 50px 0;
 }
 .features-section-eight .bg-layer {
   position: absolute;
@@ -6255,7 +6255,7 @@ Section Title
 ***/
 .about-section-two {
   position: relative;
-  padding: 120px 0 70px;
+  padding: 50px 0 70px;
 }
 .about-section-two .icon-object-1 {
   right: -320px;
@@ -13371,7 +13371,7 @@ Section Title
   }
 }
 .talk-three__form form {
-  max-width: 850px;
+  /* max-width: 850px; */
 }
 .talk-three__form form input,
 .talk-three__form form textarea {
@@ -13438,7 +13438,7 @@ Section Title
 ***/
 .news-section {
   position: relative;
-  padding: 120px 0 90px;
+  padding: 40px 0 90px;
   overflow: hidden;
 }
 .news-section .anim-icons {
@@ -13512,10 +13512,10 @@ Section Title
 .news-block .image-box .date {
   position: absolute;
   left: 0px;
-  bottom: 30px;
+  bottom: 10px;
   z-index: 1;
-  width: 106px;
-  height: 77px;
+  width: 110px;
+  height: 40px;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -13526,7 +13526,7 @@ Section Title
   -webkit-box-direction: normal;
       -ms-flex-direction: column;
           flex-direction: column;
-  padding-left: 30px;
+  padding-left: 10px;
   padding-top: 6px;
   font-size: 14px;
   color: var(--theme-color-white);
@@ -13544,17 +13544,17 @@ Section Title
   position: absolute;
   right: 0px;
   top: 0;
-  height: 170px;
-  width: 170px;
+  height: 40px;
+  width: 120px;
   background-color: var(--theme-color1);
-  border-radius: 50%;
+  border-radius: 10px;
   content: "";
   z-index: -1;
 }
 .news-block .content-box {
   position: relative;
   margin-top: -30px;
-  margin-right: 20px;
+  /* margin-right: 20px; */
   padding: 25px 30px 0;
   background-color: var(--theme-color-white);
   border: 1px solid #e6e8ed;
@@ -13595,14 +13595,15 @@ Section Title
   position: relative;
   padding: 15px 0;
   font-size: 12px;
-  line-height: 25px;
+  line-height: 5px;
   color: #73787d;
   font-weight: 500;
-  border-top: 1px solid #d9e0e6;
+  /* border-top: 1px solid #d9e0e6; */
   margin-top: 20px;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
+  background-color:#fafafa;
   letter-spacing: 0.1em;
   -webkit-transition: all 100ms linear;
   transition: all 100ms linear;

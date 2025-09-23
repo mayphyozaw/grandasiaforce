@@ -1,6 +1,5 @@
 @extends('layouts.main')
 @section('content')
-
     <section class="features-section-seven">
         <div class="row g-0">
             <div class="feature-block-five col-xl-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="400ms">
@@ -37,63 +36,71 @@
     </section>
 
 
-	<section class="about-section-two pb-0">
-		<div class="auto-container">
-			<div class="row">
-				<div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 order-lg-2 wow fadeInRight" data-wow-delay="600ms">
-					<div class="inner-column">
-						<div class="sec-title">
-							<span class="sub-title">ABOUT US</span>
-							<h3 style="font-family:Verdana, Geneva, Tahoma, sans-serif;">Our Excellency for Your Fulfillment!</h3>
-							<div class="text">
-								<span style="font-weight:bold; color:#062c6d">Grand Asia Force Company Limited</span> is a top Myanmar employment agency, licensed by the Ministry of Labour (No. 222/2019). We specialize in sourcing and training skilled workers, ensuring full legal compliance, and offering post-employment support. With successful placements in Thailand, Japan, Singapore, and Malaysia, we’re your trusted partner for fast, reliable recruitment solutions.
-							</div>
+    <section class="about-section-two pb-0">
+        <div class="auto-container">
+            <div class="row">
+                <div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 order-lg-2 wow fadeInRight"
+                    data-wow-delay="600ms">
+                    <div class="inner-column">
+                        <div class="sec-title">
+                            <span class="sub-title">ABOUT US</span>
+                            <h3 style="font-family:Verdana, Geneva, Tahoma, sans-serif;">Our Excellency for Your
+                                Fulfillment!</h3>
+                            <div class="text">
+                                <span style="font-weight:bold; color:#062c6d">Grand Asia Force Company Limited</span> is a
+                                top Myanmar employment agency, licensed by the Ministry of Labour (No. 222/2019). We
+                                specialize in sourcing and training skilled workers, ensuring full legal compliance, and
+                                offering post-employment support. With successful placements in Thailand, Japan, Singapore,
+                                and Malaysia, we’re your trusted partner for fast, reliable recruitment solutions.
+                            </div>
 
-							<ul class="list-style-three">
-								<li>Glorious</li>
-								<li>Accountable</li>
-								<li>Facilitative</li>
-							</ul>
-						</div>
+                            <ul class="list-style-three">
+                                <li>Glorious</li>
+                                <li>Accountable</li>
+                                <li>Facilitative</li>
+                            </ul>
+                        </div>
 
-						<div class="content-box">
-							
-							<div class="text" style="font-size: 16px;">
-								{{-- We are more than a recruitment agency,connecting the right people with the right job. 
+                        <div class="content-box">
+
+                            <div class="text" style="font-size: 16px;">
+                                {{-- We are more than a recruitment agency,connecting the right people with the right job. 
 								Acting as a bridge, we link talent with opportunities that truly fit. --}}
-							<br>
-							</div>
-							
-
-							<div class="info-box">
-								<div class="icon">
-									<i class="flaticon-cooperation"></i>
-								</div>
-								<h6 class="title">Trusted by Clients</h6>
-							</div>
-
-							<a href="" class="theme-btn btn-style-one">
-								<span class="btn-title">Read more....</span></a>
-						</div>
-					</div>
-				</div>
-
-				<!-- Image Column -->
-				<div class="image-column col-xl-6 col-lg-5 col-md-12 col-sm-12">
-					<div class="inner-column style-two wow fadeInLeft">
-						<span class="icon-dots"></span>
-						<figure class="image-1 overlay-anim wow fadeInUp"><img src="{{asset('data/about/2.jpeg')}}" alt=""></figure>
-						<figure class="image-2 overlay-anim wow fadeInRight"><img src="{{asset('data/about/1.webp')}}" alt=""></figure>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-   
+                                <br>
+                            </div>
 
 
-	
+                            <div class="info-box">
+                                <div class="icon">
+                                    <i class="flaticon-cooperation"></i>
+                                </div>
+                                <h6 class="title">Trusted by Clients</h6>
+                            </div>
+
+                            <a href="" class="theme-btn btn-style-one">
+                                <span class="btn-title">Read more....</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image Column -->
+                <div class="image-column col-xl-6 col-lg-5 col-md-12 col-sm-12">
+                    <div class="inner-column style-two wow fadeInLeft">
+                        <span class="icon-dots"></span>
+                        <figure class="image-1 overlay-anim wow fadeInUp"><img src="{{ asset('data/about/2.jpeg') }}"
+                                alt=""></figure>
+                        <figure class="image-2 overlay-anim wow fadeInRight"><img src="{{ asset('data/about/1.webp') }}"
+                                alt=""></figure>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
     {{-- Vision/Mission --}}
     <section class="features-section-eight pt-0 pb-0">
         <div class="bg-layer"></div>
@@ -407,165 +414,134 @@
     </section>
 
 
-	<section class="testimonial-section style-two pt-10 pb-0" hidden>
-		<div class="bg-layer style-two"></div>
-		<div class="anim-icons">
-			<span class="icon icon-wide-map"></span>
-		</div>
-		<div class="auto-container">
-			<div class="carousel-outer">
-				<div class="testimonial-carousel owl-carousel owl-theme">
-					<!-- Testimonial Block -->
-					<div class="testimonial-block">
-						<div class="inner-box">
-							
-							<div class="content-box">
-								<div class="text">
-									<figure class="image">
-										<img src="{{asset('data/company-license/1.png')}}" alt="" style="height:350px;width:250px;">
-									</figure>
-								</div>
-								<br>
-								<div class="info-box">
-									<h5 class="name">Company Dica</h5>
-									<span class="designation">Grand Asia Force Co.,Ltd</span>
-								</div>
-								<div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
-							</div>
-						</div>
-					</div>
-
-					<!-- Testimonial Block -->
-					<div class="testimonial-block">
-						<div class="inner-box">
-							
-							<div class="content-box">
-								<div class="text">
-									<figure class="image">
-										<img src="{{asset('data/company-license/2.png')}}" alt="" style="height:350px;width:250px;">
-									</figure>
-								</div>
-								<br>
-								<div class="info-box">
-									<h5 class="name">Company License</h5>
-									<span class="designation">Grand Asia Force Co.,Ltd</span>
-								</div>
-								<div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
-							</div>
-						</div>
-					</div>
-					<!-- Testimonial Block -->
-					<div class="testimonial-block">
-						<div class="inner-box">
-							
-							<div class="content-box">
-								<div class="text">
-									<figure class="image">
-										<img src="{{asset('data/company-license/3.png')}}" alt="" style="height:350px;width:250px;">
-									</figure>
-								</div>
-								<br>
-								<div class="info-box">
-									<h5 class="name">Company License</h5>
-									<span class="designation">Grand Asia Force Co.,Ltd</span>
-								</div>
-								<div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	
-	<br><br>
-	
-
-    {{-- Activities --}}
-
-    <section class="news-section ">
-
+    <section class="testimonial-section style-two pt-10 pb-0" hidden>
+        <div class="bg-layer style-two"></div>
+        <div class="anim-icons">
+            <span class="icon icon-wide-map"></span>
+        </div>
         <div class="auto-container">
-            <div class="sec-title text-center">
-                <span class="sub-title">recent news feed</span>
-                <h2>Latest News & Articles <br>From the Blog.</h2>
-            </div>
+            <div class="carousel-outer">
+                <div class="testimonial-carousel owl-carousel owl-theme">
+                    <!-- Testimonial Block -->
+                    <div class="testimonial-block">
+                        <div class="inner-box">
 
-            <div class="row">
-                <!-- Service Block -->
-                <div class="service-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
-                    <div class="inner-box">
-                        <div class="image-box">
-                            <figure class="image">
-                                <a href="#">
-                                    <img src="{{ asset('data/activities/1.jpg') }}" alt=""></a>
-                            </figure>
-                            <div class="icon-box"><i class="icon flaticon-job-interview"></i></div>
-                        </div>
-                        <div class="content-box">
-                            <div class="bg-pattern-1"></div>
-                            <h4 class="title">
-                                <a href="#">Grand Asia Force Co.,Ltd</a>
-                            </h4>
-                            <div class="text">Fusce pretium sem ism the eget mattis. Nam hendrerit elit veltion autopass.
+                            <div class="content-box">
+                                <div class="text">
+                                    <figure class="image">
+                                        <img src="{{ asset('data/company-license/1.png') }}" alt=""
+                                            style="height:350px;width:250px;">
+                                    </figure>
+                                </div>
+                                <br>
+                                <div class="info-box">
+                                    <h5 class="name">Company Dica</h5>
+                                    <span class="designation">Grand Asia Force Co.,Ltd</span>
+                                </div>
+                                <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
                             </div>
-                            <br>
+                        </div>
+                    </div>
 
+                    <!-- Testimonial Block -->
+                    <div class="testimonial-block">
+                        <div class="inner-box">
+
+                            <div class="content-box">
+                                <div class="text">
+                                    <figure class="image">
+                                        <img src="{{ asset('data/company-license/2.png') }}" alt=""
+                                            style="height:350px;width:250px;">
+                                    </figure>
+                                </div>
+                                <br>
+                                <div class="info-box">
+                                    <h5 class="name">Company License</h5>
+                                    <span class="designation">Grand Asia Force Co.,Ltd</span>
+                                </div>
+                                <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial Block -->
+                    <div class="testimonial-block">
+                        <div class="inner-box">
+
+                            <div class="content-box">
+                                <div class="text">
+                                    <figure class="image">
+                                        <img src="{{ asset('data/company-license/3.png') }}" alt=""
+                                            style="height:350px;width:250px;">
+                                    </figure>
+                                </div>
+                                <br>
+                                <div class="info-box">
+                                    <h5 class="name">Company License</h5>
+                                    <span class="designation">Grand Asia Force Co.,Ltd</span>
+                                </div>
+                                <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i
+                                        class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                            </div>
                         </div>
                     </div>
                 </div>
-
-                <!-- Service Block -->
-                <div class="service-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
-                    <div class="inner-box">
-                        <div class="image-box">
-                            <figure class="image">
-                                <a href="#">
-                                    <img src="{{ asset('data/activities/2.jpg') }}" alt=""></a>
-                            </figure>
-                            <div class="icon-box">
-                                <i class="icon flaticon-job-interview"></i>
-                            </div>
-                        </div>
-                        <div class="content-box">
-                            <div class="bg-pattern-1"></div>
-                            <h4 class="title">
-                                <a href="#">Grand Asia Force Co.,Ltd</a>
-                            </h4>
-                            <div class="text">Fusce pretium sem ism the eget mattis. Nam hendrerit elit veltion autopass.
-                            </div>
-                            <br>
-
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Service Block -->
-                <div class="service-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
-                    <div class="inner-box">
-                        <div class="image-box">
-                            <figure class="image"><a href="#">
-                                    <img src="{{ asset('data/activities/3.jpg') }}" alt=""></a></figure>
-                            <div class="icon-box">
-                                <i class="icon flaticon-job-interview"></i>
-                            </div>
-                        </div>
-                        <div class="content-box">
-                            <div class="bg-pattern-1"></div>
-                            <h4 class="title">
-                                <a href="#">Grand Asia Force Co.,Ltd</a>
-                            </h4>
-                            <div class="text">Fusce pretium sem ism the eget mattis. Nam hendrerit elit veltion autopass.
-                            </div>
-                            <br>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
+    <br><br>
+
+   
+
+    {{-- Activities --}}
+    <section class="news-section">
+        <div class="auto-container">
+            <div class="sec-title text-center">
+
+                <span class="sub-title">From Grand Asia Force Co.,Ltd </span>
+                <h2 style="font-family: Noto Sans, sans-serif">Recent Activities</h2>
+            </div>
+            <div class="row">
+                @foreach ($activities as $activitie)
+                    @php
+                        $values = explode(',', $activitie->gallery);
+                    @endphp
+                    @foreach ($values as $photo)
+                        <div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
+                            <div class="inner-box">
+                                <div class="image-box">
+                                    <figure class="image"><a href="#">
+                                            <img src="{{ $photo }}" alt="Grand Asia Force Co.,Ltd"></a>
+                                    </figure>
+                                    <span class="date">
+                                        {{ $activitie->subtitle ?? '' }}
+                                    </span>
+                                </div>
+                                <div class="content-box">
+                                    <ul class="post-info">
+                                        <li><i class="fa fa-user-circle"></i> by Admin</li>
+                                    </ul>
+                                    <h4 class="title"><a href="#" style="font-family: Noto Sans, sans-serif">
+                                            {{ $activitie->title ?? '' }}
+                                        </a>
+                                    </h4>
+                                    <p style="font-size:14px;">
+                                        {!! $activitie->description ?? '' !!}
+                                        {{-- Interview to Work in Japan from Grand Asia Force Company Limited  --}}
+                                    </p>
+                                    <a href="#" class="read-more"
+                                        style="font-size:14px;font-weight:bold; color:#062c6d; justify-content:center">Grand
+                                        Asia Force Company </a>
+                                </div>
+                            </div>
+                        </div>
+                    @endforeach
+                @endforeach
+            </div>
+        </div>
+    </section>
 
     <style>
         .flex-container {
@@ -587,7 +563,7 @@
             /* keep your set width */
         }
     </style>
-    
+
 
     <section class="gallery-section-two p-0">
         <div class="carousel-outer flex-container">
@@ -611,7 +587,4 @@
 
         </div>
     </section>
-
-	
-
 @endsection
